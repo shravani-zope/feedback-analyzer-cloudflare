@@ -1,0 +1,22 @@
+{
+	"name": "feedback-analyzer",
+	"main": "src/index.ts",
+	"compatibility_date": "2024-04-03",
+	"ai": {
+	  "binding": "AI"
+	},
+	"d1_databases": [
+	  {
+		"binding": "DB",
+		"database_name": "feedback_db",
+		"database_id": "c27190f0-b634-44f4-ae4a-b24c5abbf067"  // ← PUT YOUR REAL ID HERE
+	  }
+	],
+	"workflows": [
+	  {
+		"binding": "FEEDBACK_WORKFLOW",
+		"name": "feedback-analysis-workflow",
+		"class_name": "FeedbackWorkflow"
+	  }
+	]
+  }
